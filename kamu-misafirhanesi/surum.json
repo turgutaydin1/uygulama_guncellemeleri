@@ -1,0 +1,6 @@
+{
+  "version": "2.3.2",
+  "notes": "Oda kaydı modalı taşma düzeltmesi, uygulama/kurum simgesi artık .ico'dan canlı okunuyor (eski BMP formatlı .ico dosyaları da desteklendi), misafirhane sekmesi değişince açık arama/takvim sonuçları otomatik yenileniyor, logo boyutları ayarlandı, Doluluk Takvimi'nde geçmiş günler soluk ve tıklanamaz, menü sırası düzenlendi, yeni müşteri paketi artık boş (kat/oda türü/tarife yok) geliyor.",
+  "zipUrl": "https://raw.githubusercontent.com/turgutaydin1/uygulama_guncellemeleri/main/kamu-misafirhanesi/Guncelleme.zip",
+  "sha256": "4ade5a079e250e4280182c9efb97de7755820c104eaab782ee7feeb56db4d9ab"
+}
