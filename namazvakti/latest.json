@@ -1,8 +1,8 @@
 {
-    "versionCode":  5062,
-    "versionName":  "0.9.0+5062",
-    "apkUrl":  "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/namazvakti-v5062/NamazVakti-5062.apk",
-    "sha256":  "a92b2db6f3966585eaadf0918fc2a8124e4459ae080497eca02a16d7e1ffebbd",
-    "notes":  "Uygulamanın güvenliği güçlendirildi. Uygulama Hakkında ekranına telif bildirimi eklendi.",
-    "publishedAt":  "2026-12-31T09:09:57Z"
+    "versionCode":  5063,
+    "versionName":  "0.9.0+5063",
+    "apkUrl":  "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/namazvakti-v5063/NamazVakti-5063.apk",
+    "sha256":  "42fd1edc4404e4a08ed84bf1de44f2b5dc8df9f6f4485626e6b18d3e39491b56",
+    "notes":  "Ana ekran widget\u0027ı yenilendi: on hazır tasarım, düz dijital saat, yeni vakit kartları. Artık tek widget var; yaklaşan günler ayardan açılıp kapatılır. Ekrandaki widget\u0027lar kendiliğinden yeni görünüme geçer.",
+    "publishedAt":  "2026-12-31T15:16:33Z"
 }
