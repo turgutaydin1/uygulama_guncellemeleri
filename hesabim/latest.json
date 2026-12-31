@@ -1,10 +1,10 @@
 {
-  "surum": "1.1.72",
-  "derleme": 74,
-  "apk": "Hesabim-1.1.72.apk",
-  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v74/Hesabim-1.1.72.apk",
-  "boyut": 105076466,
-  "sha256": "19faa269c126dae98c20b4ad39f81f9d5b38973da9250dbf4253e3e3608f4f2b",
-  "tarih": "2026-12-30",
-  "notlar": "Dagitim: eski guncelleme deposuna yayin kaldirildi"
+  "surum": "1.1.73",
+  "derleme": 75,
+  "apk": "Hesabim-1.1.73.apk",
+  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v75/Hesabim-1.1.73.apk",
+  "boyut": 98162766,
+  "sha256": "a1d639193998cc4ca8fb7ee03f226633d85f3f404d9280deada08605146f8c03",
+  "tarih": "2026-12-31",
+  "notlar": "Kod karistirma, imza denetimi ve sahiplik bilgisi eklendi"
 }
