@@ -1,8 +1,8 @@
 {
-    "versionCode":  5061,
-    "versionName":  "0.9.0+5061",
-    "apkUrl":  "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/namazvakti-v5061/NamazVakti-5061.apk",
-    "sha256":  "7f8ef28bc8768930f87f457c6d103072ff9cf11769816f83d74bccd769165b65",
-    "notes":  "Güncellemeler artık yeni ortak depodan geliyor.",
-    "publishedAt":  "2026-12-30T20:23:09Z"
+    "versionCode":  5062,
+    "versionName":  "0.9.0+5062",
+    "apkUrl":  "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/namazvakti-v5062/NamazVakti-5062.apk",
+    "sha256":  "a92b2db6f3966585eaadf0918fc2a8124e4459ae080497eca02a16d7e1ffebbd",
+    "notes":  "Uygulamanın güvenliği güçlendirildi. Uygulama Hakkında ekranına telif bildirimi eklendi.",
+    "publishedAt":  "2026-12-31T09:09:57Z"
 }
