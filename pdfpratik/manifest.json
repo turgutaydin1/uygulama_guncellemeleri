@@ -1,0 +1,41 @@
+{
+  "app": "PDFPratik",
+  "schema_version": 1,
+  "updated_at": "2027-01-01T16:27:15Z",
+  "platforms": {
+    "windows": {
+      "latest_version": "1.0.1",
+      "min_supported_version": "1.0.0",
+      "force_update": false,
+      "download_url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/pdfpratik-win-v1.0.1/PDFPratik_Kurulum_1.0.1.exe",
+      "sha256": "5edcc1e93d3e10585e3765622d946cc5a09aac714e50c147638ed523064893c5",
+      "portable_download_url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/pdfpratik-win-v1.0.1/PDFPratik_Portable_1.0.1.zip",
+      "portable_sha256": "ea8251849d3ffab6916efa62b592d7fe6f0cdb8a55864da286009ef22f225b82",
+      "changelog": [
+        "Üst menüde Sayfa Düzenle yenilendi: Birleştir, Böl, Çoğalt, Döndür, Sil ve Yeniden Sırala tek yerde.",
+        "Arka plan: boş sayfaya veya açık PDF'e renk ya da resim koyabilirsiniz. Eklediğiniz resmi de arka plan yapabilirsiniz.",
+        "Program artık İngilizce, Arapça, İspanyolca, Rusça ve Portekizce de kullanılabiliyor.",
+        "Form Doldur: kutuları yalnızca çizilmiş formlar artık doldurulabilir yapılıyor.",
+        "Soldaki sütunun simgeleri büyütüldü.",
+        "Toplu İşlem penceresinin kapanmaması düzeltildi."
+      ]
+    },
+    "android": {
+      "latest_version": "",
+      "version_code": 0,
+      "min_supported_version": "",
+      "force_update": false,
+      "store_url": "",
+      "apk_url": "",
+      "sha256": "",
+      "changelog": []
+    },
+    "ios": {
+      "latest_version": "",
+      "min_supported_version": "",
+      "force_update": false,
+      "store_url": "",
+      "changelog": []
+    }
+  }
+}
