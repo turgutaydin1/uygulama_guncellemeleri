@@ -1,10 +1,10 @@
 {
-  "surum": "1.1.73",
-  "derleme": 75,
-  "apk": "Hesabim-1.1.73.apk",
-  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v75/Hesabim-1.1.73.apk",
-  "boyut": 98162766,
-  "sha256": "a1d639193998cc4ca8fb7ee03f226633d85f3f404d9280deada08605146f8c03",
-  "tarih": "2026-12-31",
-  "notlar": "Kod karistirma, imza denetimi ve sahiplik bilgisi eklendi"
+  "surum": "1.1.74",
+  "derleme": 76,
+  "apk": "Hesabim-1.1.74.apk",
+  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v76/Hesabim-1.1.74.apk",
+  "boyut": 98179530,
+  "sha256": "e60145c240a136e4713114a748906ee9f1b0d5b65d216077a08f92f7bff5f580",
+  "tarih": "2027-01-01",
+  "notlar": "Akilli Ev (Xiaomi harita): buyuk tuval, yakinlastirma, tam ekran ve 5sn canli takip; CLAUDE.md: eski guncelleme deposunun silindigi yazildi"
 }
