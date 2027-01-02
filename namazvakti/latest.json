@@ -1,8 +1,8 @@
 {
-    "versionCode":  5063,
-    "versionName":  "0.9.0+5063",
-    "apkUrl":  "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/namazvakti-v5063/NamazVakti-5063.apk",
-    "sha256":  "42fd1edc4404e4a08ed84bf1de44f2b5dc8df9f6f4485626e6b18d3e39491b56",
-    "notes":  "Ana ekran widget\u0027ı yenilendi: on hazır tasarım, düz dijital saat, yeni vakit kartları. Artık tek widget var; yaklaşan günler ayardan açılıp kapatılır. Ekrandaki widget\u0027lar kendiliğinden yeni görünüme geçer.",
-    "publishedAt":  "2026-12-31T15:16:33Z"
+    "versionCode":  5064,
+    "versionName":  "0.9.0+5064",
+    "apkUrl":  "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/namazvakti-v5064/NamazVakti-5064.apk",
+    "sha256":  "4c8a18694f3d3569abbf8becac1d8ae7ecb12e03cd249f29d657ae291abed785",
+    "notes":  "Surum 0.9.0+5064",
+    "publishedAt":  "2027-01-02T11:50:59Z"
 }
