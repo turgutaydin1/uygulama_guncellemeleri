@@ -1,0 +1,14 @@
+PDFPratik
+© 2026 Turgut Aydın
+
+AD VE LOGO
+PDFPratik adı ve logosu Turgut Aydın'a aittir, izinsiz kullanılamaz. Programın değiştirilmiş bir kopyasını dağıtan kişi kendi adını ve logosunu kullanmalı, telif bildirimlerini kaldırmamalıdır.
+
+PROGRAMIN KODU
+Programın kaynak kodu GNU AGPL 3.0 lisansıyla açıktır. Kodu inceleyebilir, değiştirebilir ve aynı lisansla dağıtabilirsin. Lisansın tam metni "Açık Kaynak Lisansları" bölümündedir.
+
+BELGELERİN
+Bütün işlemler kendi bilgisayarında yapılır. Belgelerin hiçbir sunucuya gönderilmez, kullanımın izlenmez. Program internete yalnızca yeni sürüm olup olmadığına bakmak için, sen izin verirsen çıkar. WhatsApp, e-posta gibi paylaşma düğmeleri dosyayı bilgisayarındaki uygulamaya senin isteğinle verir.
+
+SORUMLULUK
+Program "olduğu gibi" sunulur, hiçbir garanti verilmez. Önemli belgelerinin yedeğini al ve karartma, sıkıştırma, dönüştürme gibi işlemlerin sonucunu paylaşmadan önce kontrol et.

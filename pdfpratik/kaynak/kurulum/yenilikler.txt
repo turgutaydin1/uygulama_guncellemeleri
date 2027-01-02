@@ -1,0 +1,11 @@
+Alan Seç'te Karart, Beyazla Kapat ve Alan Sil düğmeleri de çıkıyor.
+Sayfa numarası ve boyut artık altta, sayfaya binmeyen bir çubukta. Kullanmayınca gizlenir; yeri Ayarlar'dan değişir.
+Yer İmleri ve Tam Ekran sağ üste taşındı. Kopyalama düğmeleri yazı seçilince çıkıyor.
+Form doldururken yazı tipi, boyu, kalınlığı ve rengi değiştirilebiliyor. Adres gibi uzun yazılar kendiliğinden alt satıra geçiyor.
+Döndür, Çoğalt ve Sayfa Sil artık sayfa seçtirmeden ekrandaki sayfaya uygulanıyor.
+Sayfalar Windows'taki gibi seçiliyor: Ctrl, Shift, fareyle çevreleme veya Ctrl+A.
+Üst menünün sırası yenilendi.
+Ayarlar'a "Menüleri Düzenle" eklendi: üst ve sol menüdeki düğmeleri istediğin sıraya koyabilirsin.
+Üst menü sadeleşti: Birleştir ve Böl artık yalnızca Sayfa Düzenle'nin altında, bütün düğmelerin adı rahat sığıyor.
+"Sil" düğmesinin adı "Sayfa Sil" oldu.
+Tek sayfalı belgede Yeniden Sırala ve Sayfa Sil boşuna ekran açmıyor, durumu söylüyor.

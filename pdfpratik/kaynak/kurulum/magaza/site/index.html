@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDFPratik</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1b1b1f; --muted: #5a5a66; --line: #e2e2e8; --accent: #0891b2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #15151a; --fg: #ececf1; --muted: #a0a0ad; --line: #2e2e37; --accent: #38c2db;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 3.5rem 16px 4rem; text-align: center; }
+  img.logo { width: 112px; height: 112px; }
+  h1 { font-size: 2.1rem; margin: 1rem 0 .25rem; }
+  .lead { color: var(--muted); margin: 0 0 2rem; font-size: 1.1rem; }
+  .features { text-align: left; max-width: 34rem; margin: 0 auto 2.5rem; }
+  .features li { margin: .4rem 0; }
+  a { color: var(--accent); }
+  nav { margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  nav a { margin: 0 .75rem; display: inline-block; }
+  footer { margin-top: 2rem; color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<img class="logo" src="pdfpratik.png" alt="PDFPratik">
+<h1>PDFPratik</h1>
+<p class="lead">Basit, Kullanıcı Dostu, Tam Teşekküllü PDF aracı.</p>
+
+<ul class="features">
+  <li>Birleştir, böl, sıkıştır</li>
+  <li>PDF'ten Word / Excel / resme; dosyalardan PDF'e</li>
+  <li>Düzenle, işaretle, imzala, form doldur</li>
+  <li>Taranmışı metne çevir (OCR)</li>
+  <li>Şifrele, gizli verileri sil, karart</li>
+  <li>Tamamen bilgisayarında çalışır — belgeleriniz hiçbir yere gönderilmez</li>
+</ul>
+
+<p><a href="gizlilik.html">Gizlilik Politikası</a></p>
+
+<nav>
+  <a href="gizlilik.html">Gizlilik</a>
+  <a href="privacy.html">Privacy (EN)</a>
+  <a href="mailto:turgutaydin1@gmail.com">İletişim</a>
+</nav>
+<footer>© 2026–2027 Turgut Aydın · PDFPratik</footer>
+
+</div>
+</body>
+</html>

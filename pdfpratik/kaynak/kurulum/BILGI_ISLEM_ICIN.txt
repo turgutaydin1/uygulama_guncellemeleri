@@ -1,0 +1,22 @@
+PDFPratik {version} - Bilgi işlem birimi için tanıtım
+
+Ne yapar        : PDF okuma, düzenleme, birleştirme, bölme, dönüştürme, imza görüntüsü ekleme,
+                  karartma ve sıkıştırma. Bütün işlemler bilgisayarın içinde yapılır.
+Geliştiren      : Turgut Aydın
+Kurulum         : Yok. Klasörden çalışır, yönetici izni istemez, hizmet veya sürücü eklemez.
+Kayıt defteri   : Taşınabilir sürüm kendi ayarı için kayıt defterine yazmaz.
+Yazdığı yerler  : Kendi klasöründeki "Veriler", kullanıcının kaydettiği dosyalar ve Windows geçici klasörü.
+Ağ bağlantısı   : Belge, kullanım bilgisi veya kişisel veri göndermez. Kullanıcı izin verirse yalnızca
+                  sürüm denetimi için raw.githubusercontent.com ve github.com adreslerine HTTPS ile
+                  bağlanır. Bu adresler kapalıysa program eksiksiz çalışır.
+Güncelleme      : Kullanıcı onayıyla. Sürüm bilgisi Ed25519 ile imzalı, dosyalar SHA-256 ile doğrulanır.
+Paylaşma        : WhatsApp, e-posta gibi düğmeler dosyayı kullanıcının isteğiyle o uygulamaya veya
+                  tarayıcıya devreder.
+Dijital imza    : Exe dosyası henüz kod imzalama sertifikasıyla imzalı değildir.
+Kaynak kodu     : AGPL 3.0 ile açıktır:
+                  https://github.com/turgutaydin1/uygulama_guncellemeleri/releases
+
+PDFPratik.exe SHA-256:
+{sha256}
+
+Programın bu bilgisayarda çalıştırılmasına izin verilmesi kurumun kararıdır.

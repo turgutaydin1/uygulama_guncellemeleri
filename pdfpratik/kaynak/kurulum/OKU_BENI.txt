@@ -1,0 +1,13 @@
+PDFPratik - Taşınabilir sürüm
+
+1. Bu PDFPratik klasörünün tamamını istediğin yere (Belgeler, masaüstü veya USB bellek) kopyala.
+2. Klasörün içindeki PDFPratik.exe dosyasına çift tıkla.
+
+Kurulum yoktur, yönetici izni gerekmez.
+Ayarların ve kayıtlı imzaların bu klasördeki "Veriler" klasöründe durur. Klasörü taşırsan onlar da gelir.
+Kaldırmak için klasörü silmen yeterlidir.
+
+Dikkat: Kayıtlı imzan da bu klasördedir. USB belleği başkasına verirken "Veriler" klasörünü verme.
+
+Windows ilk açılışta "bilinmeyen yayıncı" uyarısı gösterebilir. Bilgisayar kurumuna aitse ve program
+açılmıyorsa BILGI_ISLEM_ICIN.txt dosyasını bilgi işlem birimine ilet ve izin iste.
