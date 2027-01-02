@@ -1,10 +1,10 @@
 {
-  "surum": "1.1.77",
-  "derleme": 79,
-  "apk": "Hesabim-1.1.77.apk",
-  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v79/Hesabim-1.1.77.apk",
+  "surum": "1.1.78",
+  "derleme": 80,
+  "apk": "Hesabim-1.1.78.apk",
+  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v80/Hesabim-1.1.78.apk",
   "boyut": 100052319,
-  "sha256": "a5518cc8c5750c06dd8727617676b9bf8581ea9e1c97e75edffbabe84c8cc033",
+  "sha256": "40e2aae8d0528483b0861e8016de13c93ee4ce5930d6be9fd0741c5eab82b7e6",
   "tarih": "2027-01-02",
-  "notlar": "parseHomeMenuOrder eski kayitli sira testini koru"
+  "notlar": "Zekat hatirlatma saat secimini sade Saat:Dakika acilir kutusuna cevir"
 }
