@@ -57,6 +57,9 @@ UPDATE_PUBLIC_KEY_B64 = _public_key()
 # Anahtar yoksa imza denetlenemez, güncelleme hiç çalışmaz. Microsoft Store sürümünü Store günceller.
 UPDATES_ON = bool(UPDATE_PUBLIC_KEY_B64) and EDITION != "magaza"
 
+# Lisans (AGPL-3.0) gereği programın kaynak kodu herkese açıktır.
+SOURCE_URL = "https://github.com/turgutaydin1/uygulama_guncellemeleri/tree/main/pdfpratik/kaynak"
+
 DEFAULT_THEME = "light"
 
 

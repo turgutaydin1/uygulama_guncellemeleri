@@ -1,0 +1,43 @@
+﻿Partner Center: öteki sayfalardaki kutular.
+
+======================================================================
+Properties > Category
+======================================================================
+Productivity
+
+======================================================================
+Properties > Privacy policy URL
+======================================================================
+https://turgutaydin1.github.io/uygulama_siteleri/pdfpratik/gizlilik.html
+
+======================================================================
+Properties > Website
+======================================================================
+https://turgutaydin1.github.io/uygulama_siteleri/pdfpratik/
+
+======================================================================
+Properties > Support contact info
+======================================================================
+turgutaydin1@gmail.com
+
+======================================================================
+Pricing and availability
+======================================================================
+Markets: hepsi
+Visibility: Public
+Base price: Free
+
+======================================================================
+Submission options > Restricted capabilities > runFullTrust açıklaması
+======================================================================
+PDFPratik is a desktop (Win32) PDF editor packaged as MSIX. It needs runFullTrust to open and save the documents the user picks in any folder, to use the user's installed Microsoft Office or LibreOffice for converting documents to PDF, to work with the user's scanner and printer, and to offer its File Explorer context menu. It does not change system settings and does not connect to the internet.
+
+======================================================================
+Submission options > Notes for certification
+======================================================================
+No account or sign-in is needed. Open any PDF with the File button, or right-click a PDF file in File Explorer and choose PDFPratik. The interface language can be changed with the Settings button at the top right. Converting Word, Excel and PowerPoint files needs Microsoft Office or LibreOffice; every other function works without them.
+
+======================================================================
+Store listings > Additional license terms
+======================================================================
+GNU AGPL-3.0. Source code: https://github.com/turgutaydin1/uygulama_guncellemeleri/tree/main/pdfpratik/kaynak

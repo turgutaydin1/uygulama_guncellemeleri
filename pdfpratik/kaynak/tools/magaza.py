@@ -67,15 +67,45 @@ def varliklar() -> None:
     print(f"  {len(TILES) + len(UNPLATED)} gorsel uretildi -> {ASSETS}")
 
 
+# Windows SDK kurulu degilse Microsoft'un resmi paketinden yalnizca gereken araclar alinir (22 MB).
+KIT = ROOT / ".venv" / "paket_araci"
+KIT_URL = ("https://api.nuget.org/v3-flatcontainer/microsoft.windows.sdk.buildtools/10.0.28000.3231/"
+           "microsoft.windows.sdk.buildtools.10.0.28000.3231.nupkg")
+KIT_SHA256 = "8a4264ae5b6294fbe74718f954fe276a5ee88c0df2b2483a6e5f53ce2be963d0"
+
+
+def arac() -> None:
+    """Paketleme aracini indirir, parmak izini dogrular, .venv/paket_araci klasorune acar."""
+    import hashlib
+    import io
+    import urllib.request
+    import zipfile
+    print("  Microsoft'un paketleme araci indiriliyor (22 MB)...")
+    with urllib.request.urlopen(KIT_URL, timeout=60) as reply:
+        data = reply.read()
+    if hashlib.sha256(data).hexdigest() != KIT_SHA256:
+        raise SystemExit("DURDURULDU: inen dosya beklenenden farkli, kullanilmadi.")
+    shutil.rmtree(KIT, ignore_errors=True)
+    KIT.mkdir(parents=True)
+    with zipfile.ZipFile(io.BytesIO(data)) as z:
+        for name in z.namelist():
+            parts = name.split("/")
+            if len(parts) == 4 and parts[0] == "bin" and parts[2] == "x64":
+                (KIT / parts[3]).write_bytes(z.read(name))
+
+
 def _tools() -> tuple[Path, Path]:
     """Windows SDK'daki makeappx.exe ve signtool.exe (en yuksek surum)."""
+    if (KIT / "makeappx.exe").exists():
+        return KIT / "makeappx.exe", KIT / "signtool.exe"
     bins = sorted((Path(r"C:\Program Files (x86)\Windows Kits\10\bin").glob("10.*/x64")),
                   key=lambda p: [int(x) for x in p.parent.name.split(".")])
     for base in reversed(bins):
         mk, sg = base / "makeappx.exe", base / "signtool.exe"
         if mk.exists() and sg.exists():
             return mk, sg
-    raise SystemExit("DURDURULDU: Windows SDK (makeappx/signtool) bulunamadi. Windows SDK kur.")
+    arac()
+    return KIT / "makeappx.exe", KIT / "signtool.exe"
 
 
 def menu_types() -> str:
@@ -96,6 +126,12 @@ def menu_texts() -> str:
         table = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         rows += [f"{language.code}\t{key}\t{table.get(text, text)}" for key, text in ACTIONS.items()]
     return "\n".join(rows) + "\n"
+
+
+def _built_version() -> str:
+    """cikti/PDFPratik klasorundeki programin surumu: yayin.py'nin yazdigi bilgiden okunur."""
+    found = sorted((ROOT / "cikti" / "GitHub" / "1_Releases").glob("PDFPratik_Kurulum_*.exe"))
+    return found[-1].stem.rsplit("_", 1)[-1] if found else ""
 
 
 def _manifest(publisher: str, identity_name: str, display_name: str) -> str:
@@ -149,8 +185,10 @@ def _pack(out: Path) -> None:
 def paket() -> None:
     k = json.loads(KIMLIK.read_text(encoding="utf-8"))
     if "PLACEHOLDER" in k["identity_name"] or "PLACEHOLDER" in k["publisher"]:
-        print("  UYARI: kurulum/magaza/kimlik.json hala PLACEHOLDER. Partner Center degerlerini gir.")
-        print("         Paket yine de uretilecek ama Store'a YUKLENEMEZ; once kimligi doldur.\n")
+        raise SystemExit("DURDURULDU: Microsoft'un verdigi kimlik henuz girilmemis (kurulum/magaza/kimlik.json).")
+    built = _built_version()
+    if built != APP_VERSION:
+        raise SystemExit(f"DURDURULDU: cikti klasorundeki program {built or 'eski'}, kod {APP_VERSION}. Once kurulum_yap.bat calistir.")
     _stage(k["publisher"], k["identity_name"], k["publisher_display_name"])
     _pack(OUT)
     print("  Bu dosya Partner Center'a IMZASIZ yuklenir; Store kendi sertifikasiyla imzalar.")

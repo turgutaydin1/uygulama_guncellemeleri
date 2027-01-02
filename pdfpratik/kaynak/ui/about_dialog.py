@@ -8,7 +8,7 @@ from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (QDialog, QHBoxLayout, QLabel, QProgressBar, QTabWidget, QTextBrowser, QVBoxLayout, QWidget)
 
 from core import placer, settings
-from core.config import (CONTACT_EMAIL, EXE_DIR, FROZEN, LICENSES_DIR, PORTABLE, SUPPORT_ON, UPDATE_REPO, UPDATES_ON)
+from core.config import (CONTACT_EMAIL, EXE_DIR, FROZEN, LICENSES_DIR, PORTABLE, SUPPORT_ON, SOURCE_URL, UPDATES_ON)
 from core.updater import Release, UpdateCheck, UpdateDownload, intact
 from core.version import (APP_NAME, APP_SLOGAN, APP_VERSION, BUILD_DATE, DEVELOPER_NAME,
                           DEVELOPER_ROLE)
@@ -109,12 +109,10 @@ class AboutDialog(QDialog):
         row.addStretch(1)
         box.addLayout(row)
         box.addWidget(self.license_view, 1)
-        if UPDATES_ON:
-            address = f"https://github.com/{UPDATE_REPO}/releases"
-            source = QLabel(T_("Programın kaynak kodu: <a style=\"color:{0}\" href=\"{1}\">{2}</a>").format(theme.hex("brand"), address, address),
-                            objectName="Sub")
-            source.setOpenExternalLinks(True)
-            box.addWidget(source)
+        source = QLabel(T_("Programın kaynak kodu: <a style=\"color:{0}\" href=\"{1}\">{2}</a>").format(theme.hex("brand"), SOURCE_URL, SOURCE_URL),
+                        objectName="Sub")
+        source.setOpenExternalLinks(True)
+        box.addWidget(source)
         return page
 
     def _check(self) -> None:

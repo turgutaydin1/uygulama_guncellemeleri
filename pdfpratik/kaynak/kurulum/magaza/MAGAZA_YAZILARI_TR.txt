@@ -1,0 +1,93 @@
+﻿Partner Center > Store listings > Turkish. Her kutuya altındaki yazıyı yapıştır.
+
+======================================================================
+Description (Açıklama)
+======================================================================
+PDFPratik, gündelik PDF işlerini tek bir sade programda toplar. Her düğmenin üstünde tam adı yazar, sonuç önce gösterilir, beğenirsen kaydedersin. Abonelik yok, reklam yok. Belgelerin bilgisayarından hiç çıkmaz.
+
+SAYFALAR
+• Birden çok PDF'i, Word, Excel ve resmi tek PDF'te birleştir.
+• PDF'i böl; sayfaları sürükleyerek sırala, döndür, çoğalt, sil.
+• Boş PDF oluştur, sayfaya renk veya resim arka planı koy.
+
+YAZI VE İMZA
+• Yazı, resim, vurgu, şekil ve not ekle; var olan yazıyı değiştir.
+• Form doldur: yazı tipini, boyunu ve rengini seç, uzun yazı kendiliğinden sığar.
+• El yazısı imza, kaşe, filigran ve sayfa numarası ekle.
+
+DÖNÜŞTÜR VE KÜÇÜLT
+• PDF'i Word, Excel, JPG veya PNG yap.
+• Word, Excel, PowerPoint, resim ve metin dosyalarını PDF yap.
+• Dosyayı küçült, e-postayla kolay gönder.
+• Taranmış belgedeki yazıyı tanı (OCR), aranabilir yap.
+
+GÜVENLİK
+• Şifre koy veya kaldır.
+• Kişisel bilgileri kalıcı olarak karart; altındaki yazı dosyadan gerçekten silinir.
+• Belgede kalan gizli verileri temizle.
+
+HIZLI ÇALIŞ
+• Aynı işi onlarca dosyaya tek seferde uygula.
+• İki PDF arasındaki farkları gör.
+• Dosyaya sağ tıkla, işini programı açmadan başlat.
+• Menüleri istediğin gibi sırala.
+• Takıldığında program içindeki resimli kılavuza bak.
+
+GİZLİLİK
+Bu sürüm internete bağlanmaz, veri toplamaz, hesap istemez.
+
+AÇIK KAYNAK
+Lisans: GNU AGPL-3.0. Kaynak kodu: https://github.com/turgutaydin1/uygulama_guncellemeleri/tree/main/pdfpratik/kaynak
+
+NOT
+Word, Excel ve PowerPoint dosyalarını PDF yapmak için bilgisayarında Microsoft Office veya LibreOffice kurulu olmalıdır.
+
+======================================================================
+What's new in this version (Yenilikler)
+======================================================================
+PDFPratik'in Microsoft Store'daki ilk sürümü.
+
+======================================================================
+Product features (Ürün özellikleri): her satırı ayrı kutuya
+======================================================================
+PDF birleştir, böl, sırala, döndür, sil
+PDF'i Word, Excel ve resme çevir
+Word, Excel, PowerPoint, resim ve metinden PDF yap
+Dosya boyutunu küçült
+Yazı, resim, vurgu, şekil ve not ekle
+Var olan yazıyı değiştir, bul ve değiştir
+PDF formu doldur, yalnızca çizilmiş formu doldurulabilir yap
+El yazısı imza ve kaşe ekle
+Filigran, sayfa numarası, üst ve alt bilgi
+Taranmış belgeyi aranabilir metne çevir (OCR)
+Tarayıcıdan veya telefon fotoğrafından PDF yap
+İki PDF'i karşılaştır
+Şifrele, şifreyi kaldır
+Kişisel bilgileri kalıcı olarak karart
+Gizli verileri temizle
+Toplu işlem: aynı işi çok dosyaya uygula
+Sağ tık menüsü
+Aydınlık ve karanlık tema
+Altı dil: Türkçe, İngilizce, Arapça, İspanyolca, Portekizce, Rusça
+Belgelerin bilgisayarından çıkmaz
+
+======================================================================
+Short description (Kısa açıklama)
+======================================================================
+Birleştir, böl, küçült, Word'e çevir, düzenle, form doldur, imzala, şifrele, karart. Basit ve kullanıcı dostu. Belgelerin bilgisayarından çıkmaz.
+
+======================================================================
+Search terms (Arama terimleri): her satırı ayrı kutuya
+======================================================================
+PDF
+PDF birleştir
+PDF Word
+PDF düzenle
+PDF küçült
+form doldur
+OCR
+
+======================================================================
+Copyright and trademark info
+======================================================================
+© 2027 Turgut Aydın

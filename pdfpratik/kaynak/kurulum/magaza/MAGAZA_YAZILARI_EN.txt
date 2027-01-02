@@ -1,0 +1,93 @@
+﻿Partner Center > Store listings > English (United States). Paste each text into its field.
+
+======================================================================
+Description
+======================================================================
+PDFPratik brings everyday PDF jobs together in one simple app. Every button shows its full name, you see the result first, and you save it only if you like it. No subscription, no ads. Your documents never leave your computer.
+
+PAGES
+• Merge several PDFs, Word, Excel files and images into one PDF.
+• Split a PDF; drag pages to reorder them, rotate, duplicate and delete.
+• Create a blank PDF and add a colour or picture background.
+
+TEXT AND SIGNATURE
+• Add text, images, highlights, shapes and notes; replace existing text.
+• Fill in forms: choose the font, size and colour, and long text fits by itself.
+• Add a handwritten signature, a stamp, a watermark and page numbers.
+
+CONVERT AND SHRINK
+• Turn a PDF into Word, Excel, JPG or PNG.
+• Turn Word, Excel, PowerPoint, image and text files into PDF.
+• Make files smaller so they are easy to email.
+• Recognise the text in scanned documents (OCR) and make them searchable.
+
+SECURITY
+• Add or remove a password.
+• Permanently redact personal information; the text underneath is really removed from the file.
+• Clean up hidden data left in the document.
+
+WORK FAST
+• Apply the same job to dozens of files at once.
+• See the differences between two PDFs.
+• Right-click a file to start a job without opening the app first.
+• Arrange the menus the way you like.
+• Look at the illustrated guide inside the app whenever you need help.
+
+PRIVACY
+This edition does not connect to the internet, collects no data and needs no account.
+
+OPEN SOURCE
+Licence: GNU AGPL-3.0. Source code: https://github.com/turgutaydin1/uygulama_guncellemeleri/tree/main/pdfpratik/kaynak
+
+NOTE
+Turning Word, Excel and PowerPoint files into PDF requires Microsoft Office or LibreOffice on your computer.
+
+======================================================================
+What's new in this version
+======================================================================
+The first release of PDFPratik in the Microsoft Store.
+
+======================================================================
+Product features: one per box
+======================================================================
+Merge, split, reorder, rotate and delete pages
+Convert PDF to Word, Excel and images
+Create PDFs from Word, Excel, PowerPoint, images and text
+Reduce file size
+Add text, images, highlights, shapes and notes
+Replace existing text, find and replace
+Fill in PDF forms, make drawn forms fillable
+Add a handwritten signature and a stamp
+Watermark, page numbers, header and footer
+Turn scans into searchable text (OCR)
+Make PDFs from a scanner or a phone photo
+Compare two PDFs
+Encrypt or remove a password
+Permanently redact personal information
+Remove hidden data
+Batch processing for many files at once
+Right-click menu
+Light and dark theme
+Six languages: English, Turkish, Arabic, Spanish, Portuguese, Russian
+Your documents never leave your computer
+
+======================================================================
+Short description
+======================================================================
+Merge, split, shrink, convert to Word, edit, fill in forms, sign, encrypt and redact PDFs. Simple and friendly. Your documents never leave your computer.
+
+======================================================================
+Search terms: one per box
+======================================================================
+PDF
+merge PDF
+PDF to Word
+edit PDF
+compress PDF
+fill PDF form
+OCR
+
+======================================================================
+Copyright and trademark info
+======================================================================
+© 2027 Turgut Aydın

@@ -1,129 +1,159 @@
-"""Microsoft Store icin ekran goruntuleri uretir (uygulamanin kendisinden, ekranda pencere acmadan).
+"""Microsoft Store icin ekran goruntuleri: programin kendisinden, uydurma belgelerle.
 
-    python tools/ekran_goruntusu.py
+    python tools/ekran_goruntusu.py [en]
 
-Ciktilar: kurulum/magaza/ekran_goruntuleri/*.png  (1920x1080, Store'a yuklenmeye uygun)
+Ciktilar: kurulum/magaza/ekran_goruntuleri/<dil>/*.png (3072x1728)
 """
-from __future__ import annotations
-
+import os
 import sys
-import time
+import tempfile
 from pathlib import Path
 
-# Not: offscreen platform kullanilmaz; orada Qt font veritabani bos kalip yazilar kutucuk cikiyor.
-# Bunun yerine pencere ekranin cok disina tasinir, boylece kullaniciya gorunmeden yakalanir.
+os.environ.setdefault("QT_QPA_PLATFORM", "offscreen")
+os.environ["QT_SCALE_FACTOR"] = "1.5"
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-OUT = ROOT / "kurulum" / "magaza" / "ekran_goruntuleri"
-W, H = 1920, 1080
+import pymupdf  # noqa: E402
+from PySide6.QtCore import QEventLoop, QRectF, QSettings, QTimer  # noqa: E402
+from PySide6.QtWidgets import QApplication  # noqa: E402
+
+from core import lang  # noqa: E402
+
+DIL = sys.argv[1] if len(sys.argv) > 1 else "tr"
+lang.use(DIL)
+EN = DIL != "tr"
+app = QApplication([])
+app.setStyle("Fusion")
+
+from core import editor_engine as ee, forms, recovery, settings  # noqa: E402
+
+work = Path(tempfile.mkdtemp(prefix="pdfpratik_"))
+settings._store = lambda: QSettings(str(work / "a.ini"), QSettings.Format.IniFormat)
+recovery.folder = lambda: work
+settings.set_view_hides(False)
+settings.set_tips(False)
+settings.set_check_updates(False)
+settings.recent_files = lambda: []
+
+from ui import main_window as mw  # noqa: E402
+from ui.theme import theme  # noqa: E402
+
+OUT = ROOT / "kurulum" / "magaza" / "ekran_goruntuleri" / DIL
+FONT, BOLD = (str(ee.font_file(ee.font_families()[0], b, False)) for b in (False, True))
+TEAL, GRAY = (0.03, 0.57, 0.70), (0.55, 0.6, 0.65)
 
 
-def ornek_pdf() -> Path:
-    """Okuyucu ekran goruntusu icin gercekci, cok sayfali Turkce ornek belge."""
-    import pymupdf
-
-    path = OUT / "_ornek.pdf"
-    doc = pymupdf.open()
-    # Turkce karakterlerin dogru gorunmesi icin Arial gomulur (Windows'ta her zaman vardir).
-    arial = r"C:\Windows\Fonts\arial.ttf"
-    baslik = "Yıllık Faaliyet Raporu 2026"
-    govde = (
-        "Bu belge PDFPratik ile görüntülenmektedir. PDFPratik; birleştirme, bölme, sıkıştırma, "
-        "dönüştürme, düzenleme, imzalama ve güvenlik işlemlerini tek bir sade programda toplar.\n\n"
-        "Tüm işlemler doğrudan bilgisayarınızda yapılır; belgeleriniz hiçbir yere gönderilmez. "
-        "İnternet bağlantısı gerekmez, uygulama çevrimdışı tam olarak çalışır.\n\n"
-        "Aşağıdaki bölümlerde örnek içerik yer almaktadır. Sayfalar arasında gezinebilir, "
-        "yazıları arayabilir, notlar ekleyebilir ve belgeyi dilediğiniz biçime dönüştürebilirsiniz."
-    )
-    for n in range(1, 4):
-        page = doc.new_page()
-        page.insert_font(fontname="F0", fontfile=arial)
-        page.insert_text((72, 90), baslik, fontsize=22, fontname="F0", fontfile=arial, color=(0.03, 0.09, 0.16))
-        page.insert_text((72, 120), f"Bölüm {n}", fontsize=14, fontname="F0", fontfile=arial, color=(0.03, 0.57, 0.70))
-        page.insert_textbox(pymupdf.Rect(72, 150, 523, 760), govde, fontsize=12, fontname="F0", fontfile=arial,
-                            color=(0.12, 0.16, 0.22), align=0)
-        page.insert_text((72, 800), f"Sayfa {n} / 3", fontsize=10, fontname="F0", fontfile=arial, color=(0.5, 0.5, 0.5))
-    doc.save(path)
-    doc.close()
-    return path
+def say(tr, en):
+    return en if EN else tr
 
 
-def main() -> int:
-    OUT.mkdir(parents=True, exist_ok=True)
-    from PySide6.QtCore import QLocale, Qt
-    from PySide6.QtWidgets import QApplication
-
-    app = QApplication(sys.argv)
-    app.setStyle("Fusion")
-    QLocale.setDefault(QLocale("tr_TR"))
-
-    from core import settings
-    from ui.main_window import MainWindow
-    from ui.theme import theme
-
-    # --- Kullanicinin GERCEK ayarlarina hic yazma: tum yazicilari etkisiz yap ---
-    _noop = lambda *a, **k: None
-    for _w in ("add_recent", "set_last_page", "set_scan_choices", "close_tip", "set_theme",
-               "set_check_updates", "set_shell_menu", "set_recovery", "set_resume", "set_tips",
-               "remind_update_later", "set_update_seen", "clear_recent", "remove_recent"):
-        setattr(settings, _w, _noop)
-    # Panelde kisisel dosya GORUNMESIN: sahte ornek liste (gercek son dosyalar okunmaz)
-    _ornek = [r"C:\Belgeler\Sözleşme.pdf", r"C:\Belgeler\Muhasebe\Fatura.pdf",
-              r"C:\Belgeler\Toplantı Sunumu.pdf"]
-    settings.recent_files = lambda: list(_ornek)
-    settings.check_updates = lambda: False   # acilista guncelleme sorusu/penceresi cikmasin
-    settings.update_asked = lambda: True
-
-    def pump(seconds: float) -> None:
-        end = time.monotonic() + seconds
-        while time.monotonic() < end:
-            app.processEvents()
-            time.sleep(0.02)
-
-    def snap(win, name: str, wait: float = 0.4) -> None:
-        pump(wait)  # arka plan render islerinin (sayfa goruntusu) bitmesini bekle
-        win.grab().save(str(OUT / name))
-        print(f"  {name}")
-
-    def build(suffix: str):
-        from PySide6.QtCore import Qt
-        win = MainWindow()
-        win.setAttribute(Qt.WidgetAttribute.WA_ShowWithoutActivating, True)
-        win.resize(W, H)
-        win.move(-30000, -30000)   # ekranin cok disi: kullaniciya gorunmez
-        win.show()
-        for _ in range(8):
-            app.processEvents()
-        return win
-
-    shots = []
-    # 1) Aydinlik tema: ana sayfa
-    theme.apply("light")
-    win = build("light")
-    win.show_home()
-    snap(win, "01_ana_sayfa.png"); shots.append("01_ana_sayfa.png")
-
-    # 2) Aydinlik tema: okuyucu (ornek belge acik)
-    pdf = ornek_pdf()
-    try:
-        win.run_job("ac", [str(pdf)])
-    except Exception as exc:
-        print("  (okuyucu acilamadi:", exc, ")")
-    snap(win, "02_okuyucu.png", wait=3.5); shots.append("02_okuyucu.png")
-    win.close()
-
-    # 3) Karanlik tema: ana sayfa
-    theme.apply("dark")
-    win2 = build("dark")
-    win2.show_home()
-    snap(win2, "03_ana_sayfa_karanlik.png"); shots.append("03_ana_sayfa_karanlik.png")
-    win2.close()
-
-    pdf.unlink(missing_ok=True)
-    print(f"\n{len(shots)} ekran goruntusu uretildi -> {OUT}")
-    return 0
+def wait(ms):
+    loop = QEventLoop()
+    QTimer.singleShot(ms, loop.quit)
+    loop.exec()
 
 
-if __name__ == "__main__":
-    raise SystemExit(main())
+def write(p, x, y, text, size=12.0, bold=False, color=(0.1, 0.12, 0.18)):
+    p.insert_text((x, y), text, fontsize=size, fontname="B" if bold else "R", fontfile=BOLD if bold else FONT, color=color)
+
+
+def report():
+    d = pymupdf.open()
+    titles = say(("Bahçe Kulübü Bülteni", "Yaz Programı", "Üyelik Bilgileri", "Bütçe", "Etkinlikler", "Gönüllüler", "Atölyeler", "Kapanış"),
+                 ("Garden Club Bulletin", "Summer Programme", "Membership", "Budget", "Events", "Volunteers", "Workshops", "Closing"))
+    rows = say(("Kulübümüz bu yıl on ikinci yaşını kutluyor.", "Fidan dikimi mart ayının ilk haftası başlıyor.",
+                "Toplantılar her ayın son cumartesi günü yapılır.", "Yeni üyelerimiz tanışma kahvaltısına davetlidir.",
+                "Sorularınızı dilek kutusuna bırakabilirsiniz."),
+               ("Our club celebrates its twelfth year this spring.", "Tree planting starts in the first week of March.",
+                "Meetings are held on the last Saturday of each month.", "New members are invited to the welcome breakfast.",
+                "You can leave your questions in the suggestion box."))
+    for n, title in enumerate(titles):
+        p = d.new_page()
+        p.draw_rect((0, 0, 595, 120), color=None, fill=TEAL)
+        write(p, 60, 72, title, 26, True, (1, 1, 1))
+        for i in range(3):
+            write(p, 60, 170 + i * 190, say(f"Bölüm {n + 1}.{i + 1}", f"Section {n + 1}.{i + 1}"), 15, True)
+            for k, row in enumerate(rows):
+                write(p, 60, 198 + i * 190 + k * 22, row)
+        write(p, 275, 812, f"{n + 1} / {len(titles)}", 10, color=GRAY)
+    path = work / say("Bülten.pdf", "Bulletin.pdf")
+    d.save(path)
+    return str(path)
+
+
+def form():
+    d = pymupdf.open()
+    p = d.new_page()
+    write(p, 60, 90, say("Üyelik Başvuru Formu", "Membership Application"), 24, True)
+    names = say(("Adı Soyadı", "Adresi", "Telefonu", "E-posta"), ("Full name", "Address", "Phone", "E-mail"))
+    for i, name in enumerate(names):
+        y = 130 + i * 34
+        p.draw_rect((60, y, 180, y + 34), color=(0.2, 0.2, 0.2), width=0.8)
+        p.draw_rect((180, y, 535, y + 34), color=(0.2, 0.2, 0.2), width=0.8)
+        write(p, 68, y + 21, name)
+        w = pymupdf.Widget()
+        w.field_name, w.field_type, w.border_width = name, pymupdf.PDF_WIDGET_TYPE_TEXT, 0
+        w.rect, w.text_font, w.text_fontsize = pymupdf.Rect(182, y + 1, 533, y + 33), "Helv", 0
+        p.add_widget(w)
+    write(p, 60, 310, say("İlgi alanlarınız", "Your interests"), 13, True)
+    for i, name in enumerate(say(("Sebze bahçesi", "Meyve ağaçları", "Çiçekler"), ("Vegetables", "Fruit trees", "Flowers"))):
+        w = pymupdf.Widget()
+        w.field_name, w.field_type, w.field_value = name, pymupdf.PDF_WIDGET_TYPE_CHECKBOX, False
+        w.rect, w.border_color = pymupdf.Rect(62, 326 + i * 26, 76, 340 + i * 26), (0.2, 0.2, 0.2)
+        p.add_widget(w)
+        write(p, 86, 338 + i * 26, name)
+    path = work / say("Başvuru.pdf", "Application.pdf")
+    d.save(path)
+    return str(path)
+
+
+def snap(name):
+    wait(900)
+    win.grab().save(str(OUT / name))
+    print(" ", name)
+
+
+OUT.mkdir(parents=True, exist_ok=True)
+for old in OUT.glob("*.png"):
+    old.unlink()
+theme.apply("light")
+win = mw.MainWindow()
+win.resize(2048, 1152)
+win.show()
+win.open_paths([report()])
+view = win.view
+snap("01_oku.png")
+win.set_mode("edit")
+c = view.desk.canvas
+uids = [p.uid for p in view.document.pages]
+c.set_selection(uids[1:4])
+snap("02_sayfa_duzenle.png")
+win.set_mode("annotate")
+c = view.reader.canvas
+c.set_tool("area")
+c.area = (uids[0], QRectF(52, 360, 330, 130))
+c.area_changed.emit()
+snap("03_duzenle_isaretle.png")
+win.set_mode("read")
+win.open_paths([form()])
+wait(600)
+c, layer = win.view.reader.canvas, win.view.reader.canvas.form
+ref = win.view.document.pages[0]
+fields = forms.fields_of(ref.source, 0)
+for f, value in zip(fields, (say("Ayşe Örnek", "Jane Sample"), say("Örnek Mahallesi, Uzun Çınar Sokak No: 12 Daire 5, Çankaya / Ankara, parkın karşısı",
+                                                                     "12 Long Plane Tree Street, Flat 5, Sample Quarter, Springfield, opposite the park"), "000 000 00 00")):
+    layer._store(ref.uid, f, value)
+for f in [f for f in fields if f.kind == "check"][::2]:
+    layer._store(ref.uid, f, "1")
+wait(300)
+layer.open(ref.uid, fields[1])
+layer.editor.moveCursor(layer.editor.textCursor().MoveOperation.End)
+snap("04_form_doldur.png")
+win.view.reader.flush()
+win.show_home()
+snap("05_ana_sayfa.png")
+theme.apply("dark")
+win._show(view)
+snap("06_karanlik.png")
+os._exit(0)

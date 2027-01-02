@@ -31,6 +31,10 @@
   <Resources>
     <Resource Language="tr-TR" />
     <Resource Language="en-US" />
+    <Resource Language="es-ES" />
+    <Resource Language="pt-BR" />
+    <Resource Language="ru-RU" />
+    <Resource Language="ar-SA" />
   </Resources>
 
   <Applications>
