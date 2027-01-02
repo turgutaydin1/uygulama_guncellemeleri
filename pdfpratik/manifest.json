@@ -1,28 +1,19 @@
 {
   "app": "PDFPratik",
   "schema_version": 1,
-  "updated_at": "2027-01-02T12:24:31Z",
+  "updated_at": "2027-01-02T12:50:15Z",
   "platforms": {
     "windows": {
-      "latest_version": "1.0.2",
+      "latest_version": "1.0.3",
       "min_supported_version": "1.0.0",
       "force_update": false,
-      "download_url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/pdfpratik-win-v1.0.2/PDFPratik_Kurulum_1.0.2.exe",
-      "sha256": "d3541568054b2fb14843b30b9522d31a8797c89ab0a74f6df1b9e14b6d427b4b",
-      "portable_download_url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/pdfpratik-win-v1.0.2/PDFPratik_Portable_1.0.2.zip",
-      "portable_sha256": "c2a42f514da3d1c3eb3190e4acd1f3c36d38032f72c72ebb7e81dfd83a163de3",
+      "download_url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/pdfpratik-win-v1.0.3/PDFPratik_Kurulum_1.0.3.exe",
+      "sha256": "6b90364614e0327741ffaf0b87e70161ff65db94d85950714486be8593bfa881",
+      "portable_download_url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/pdfpratik-win-v1.0.3/PDFPratik_Portable_1.0.3.zip",
+      "portable_sha256": "a8b8addd6560e99fb2e3fcfddec2e39a1c1c6a321a07c791a7feb58b5a1e96c6",
       "changelog": [
-        "Alan Seç'te Karart, Beyazla Kapat ve Alan Sil düğmeleri de çıkıyor.",
-        "Sayfa numarası ve boyut artık altta, sayfaya binmeyen bir çubukta. Kullanmayınca gizlenir; yeri Ayarlar'dan değişir.",
-        "Yer İmleri ve Tam Ekran sağ üste taşındı. Kopyalama düğmeleri yazı seçilince çıkıyor.",
-        "Form doldururken yazı tipi, boyu, kalınlığı ve rengi değiştirilebiliyor. Adres gibi uzun yazılar kendiliğinden alt satıra geçiyor.",
-        "Döndür, Çoğalt ve Sayfa Sil artık sayfa seçtirmeden ekrandaki sayfaya uygulanıyor.",
-        "Sayfalar Windows'taki gibi seçiliyor: Ctrl, Shift, fareyle çevreleme veya Ctrl+A.",
-        "Üst menünün sırası yenilendi.",
-        "Ayarlar'a \"Menüleri Düzenle\" eklendi: üst ve sol menüdeki düğmeleri istediğin sıraya koyabilirsin.",
-        "Üst menü sadeleşti: Birleştir ve Böl artık yalnızca Sayfa Düzenle'nin altında, bütün düğmelerin adı rahat sığıyor.",
-        "\"Sil\" düğmesinin adı \"Sayfa Sil\" oldu.",
-        "Tek sayfalı belgede Yeniden Sırala ve Sayfa Sil boşuna ekran açmıyor, durumu söylüyor."
+        "Programın kaynak kodu herkese açıldı. Bağlantısı Hakkında ve İletişim penceresinde.",
+        "Microsoft Store sürümü hazırlandı."
       ]
     },
     "android": {
