@@ -1,10 +1,10 @@
 {
-  "surum": "1.1.75",
-  "derleme": 77,
-  "apk": "Hesabim-1.1.75.apk",
-  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v77/Hesabim-1.1.75.apk",
-  "boyut": 99872095,
-  "sha256": "61e462620ce38539f7357d18671e4810247c158778e3fc6f61d37fd3c216832e",
+  "surum": "1.1.77",
+  "derleme": 79,
+  "apk": "Hesabim-1.1.77.apk",
+  "url": "https://github.com/turgutaydin1/uygulama_guncellemeleri/releases/download/hesabim-v79/Hesabim-1.1.77.apk",
+  "boyut": 100052319,
+  "sha256": "a5518cc8c5750c06dd8727617676b9bf8581ea9e1c97e75edffbabe84c8cc033",
   "tarih": "2027-01-02",
-  "notlar": "Akilli Ev: Uygulama ici Modem Paneli (WebView), otomatik Wi-Fi QR ve ZTE giris duzeltmesi; Zekat ve Nisap Takibi bolumunu ekle; Akilli Ev: Modem ve Router kontrol merkezi (ZTE H3601P, Wi-Fi QR, Kara Liste); Akilli Ev: otomatik MAC kesfi (LG/Samsung/UPnP/ARP) ve aktif/pasif cihaz yonetimi; Akilli Ev (Xiaomi harita): Buluttan Al dugmesi ve otomatik bulut yedegi"
+  "notlar": "parseHomeMenuOrder eski kayitli sira testini koru"
 }
