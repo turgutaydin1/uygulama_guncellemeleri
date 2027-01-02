@@ -3,7 +3,9 @@
 ======================================================================
 Description
 ======================================================================
-PDFPratik brings everyday PDF jobs together in one simple app. Every button shows its full name, you see the result first, and you save it only if you like it. No subscription, no ads. Your documents never leave your computer.
+PDFPratik: Simple, Friendly, Complete.
+
+All your everyday PDF jobs in one simple app. Every button shows its full name, you see the result first, and you save it only if you like it. No subscription, no ads. Your documents never leave your computer.
 
 PAGES
 • Merge several PDFs, Word, Excel files and images into one PDF.
@@ -74,7 +76,7 @@ Your documents never leave your computer
 ======================================================================
 Short description
 ======================================================================
-Merge, split, shrink, convert to Word, edit, fill in forms, sign, encrypt and redact PDFs. Simple and friendly. Your documents never leave your computer.
+PDFPratik: Simple, Friendly, Complete. Merge, split, shrink, convert to Word, edit, fill in forms, sign, encrypt and redact PDFs. Your documents never leave your computer.
 
 ======================================================================
 Search terms: one per box

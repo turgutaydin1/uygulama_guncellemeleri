@@ -41,7 +41,7 @@
     <Application Id="PDFPratik" Executable="PDFPratik.exe" EntryPoint="Windows.FullTrustApplication">
       <uap:VisualElements
           DisplayName="PDFPratik"
-          Description="Basit, kullanici dostu, tam tesekkullu PDF araci."
+          Description="PDFPratik: Basit, Kullanıcı Dostu, Tam Teşekküllü."
           BackgroundColor="#0F172A"
           Square150x150Logo="Assets\Square150x150Logo.png"
           Square44x44Logo="Assets\Square44x44Logo.png">

@@ -3,7 +3,9 @@
 ======================================================================
 Description (Açıklama)
 ======================================================================
-PDFPratik, gündelik PDF işlerini tek bir sade programda toplar. Her düğmenin üstünde tam adı yazar, sonuç önce gösterilir, beğenirsen kaydedersin. Abonelik yok, reklam yok. Belgelerin bilgisayarından hiç çıkmaz.
+PDFPratik: Basit, Kullanıcı Dostu, Tam Teşekküllü.
+
+Gündelik PDF işlerinin hepsi tek bir sade programda. Her düğmenin üstünde tam adı yazar, sonuç önce gösterilir, beğenirsen kaydedersin. Abonelik yok, reklam yok. Belgelerin bilgisayarından hiç çıkmaz.
 
 SAYFALAR
 • Birden çok PDF'i, Word, Excel ve resmi tek PDF'te birleştir.
@@ -74,7 +76,7 @@ Belgelerin bilgisayarından çıkmaz
 ======================================================================
 Short description (Kısa açıklama)
 ======================================================================
-Birleştir, böl, küçült, Word'e çevir, düzenle, form doldur, imzala, şifrele, karart. Basit ve kullanıcı dostu. Belgelerin bilgisayarından çıkmaz.
+PDFPratik: Basit, Kullanıcı Dostu, Tam Teşekküllü. Birleştir, böl, küçült, Word'e çevir, düzenle, form doldur, imzala, şifrele, karart. Belgelerin bilgisayarından çıkmaz.
 
 ======================================================================
 Search terms (Arama terimleri): her satırı ayrı kutuya
